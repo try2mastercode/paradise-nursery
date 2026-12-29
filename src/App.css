@@ -1,0 +1,104 @@
+:root {
+  --leaf: #1f4d3a;
+  --leaf-dark: #143427;
+  --moss: #5e7f4a;
+  --glass: #eef4ef;
+  --marigold: #e8b93c;
+  --ink: #17261f;
+
+  font-family: 'Figtree', system-ui, sans-serif;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--glass);
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Young Serif', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 1.4rem;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--marigold);
+  outline-offset: 3px;
+}
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 2rem clamp(1rem, 6vw, 6rem);
+}
+
+/* Background image for the Paradise Nursery landing page */
+.background-image {
+  position: fixed;
+  inset: 0;
+  background-image: url('./assets/background.svg');
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.landing-content {
+  max-width: 36rem;
+  background: rgba(238, 244, 239, 0.94);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border-radius: 12rem 12rem 1rem 1rem;
+  padding-top: clamp(4rem, 8vw, 6rem);
+  text-align: center;
+}
+
+.landing-content h1 {
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  color: var(--leaf);
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 1.25rem;
+  color: var(--moss);
+  font-weight: 600;
+}
+
+.about-us {
+  text-align: left;
+}
+
+.get-started-button {
+  margin-top: 0.75rem;
+  background: var(--leaf);
+  color: white;
+  font-size: 1.15rem;
+  padding: 0.85rem 2.6rem;
+}
+
+.get-started-button:hover {
+  background: var(--leaf-dark);
+}
